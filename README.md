@@ -51,4 +51,5 @@ Este repositório será atualizado conforme novos projetos forem sendo desenvolv
 ## Contato
 
 - GitHub: https://github.com/igorchacon02-maker
+- www.linkedin.com/in/igor-chacon-de-aguiar-b325a040a
 
