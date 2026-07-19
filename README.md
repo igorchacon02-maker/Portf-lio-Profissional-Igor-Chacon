@@ -51,4 +51,4 @@ Este repositório será atualizado conforme novos projetos forem sendo desenvolv
 ## Contato
 
 - GitHub: https://github.com/igorchacon02-maker
-- LinkedIn: *(adicione o link do seu perfil quando criar ou atualizar)*
+
